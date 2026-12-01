@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap');
+:root{--navy:#173b59;--blue:#286d91;--gold:#d7b76b;--ink:#203243;--muted:#6c7b87;--paper:#f4f7fa}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Tajawal",Tahoma,Arial,sans-serif}
+.hero{background:linear-gradient(145deg,#173b59,#245b78);color:white;text-align:center;padding:32px 18px 28px;border-radius:0 0 30px 30px;box-shadow:0 8px 24px #173b5922}
+.brand-mark{width:66px;height:66px;margin:0 auto 10px;border:2px solid var(--gold);border-radius:22px;display:grid;place-items:center;font-size:35px;font-weight:800;color:var(--gold);background:#ffffff12}
+.eyebrow{margin:0;color:#e6d7b4;font-weight:700}
+h1{font-size:clamp(25px,6vw,34px);margin:7px 0}
+.subtitle{margin:0;color:#e7eef3}
+.designer{display:inline-block;margin-top:16px;padding:7px 15px;border:1px solid #ffffff55;border-radius:30px;color:#f3dfad;font-size:14px}
+main{max-width:900px;margin:0 auto;padding:22px 16px 30px}
+.welcome{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:0 0 24px}
+.welcome h2{font-size:20px;margin:0 0 5px}.welcome p{margin:0;color:var(--muted);font-size:14px}
+.install-btn{border:0;border-radius:13px;background:var(--gold);color:#203243;font:700 14px "Tajawal",sans-serif;padding:11px 14px;white-space:nowrap;cursor:pointer}
+.section-title{font-size:19px;margin:0 0 13px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.tile{min-height:140px;background:white;border:1px solid #e4eaf0;border-radius:19px;padding:17px 14px;text-decoration:none;color:var(--ink);display:flex;flex-direction:column;align-items:flex-start;gap:7px;box-shadow:0 5px 15px #173b590a;transition:transform .15s}
+.tile:active{transform:scale(.98)}
+.tile.primary{border-color:#c8dce8;background:#edf5f9}
+.tile-icon{width:39px;height:39px;border-radius:13px;background:#e8f0f5;color:var(--blue);display:grid;place-items:center;font-size:23px;font-weight:800}
+.tile:nth-child(2) .tile-icon{background:#e9f0ff;color:#1769aa}
+.tile strong{font-size:16px}.tile small{font-size:12px;color:var(--muted)}
+.install-help{margin-top:25px;background:white;border-radius:18px;padding:18px;border:1px solid #e4eaf0;line-height:1.8}
+.install-help h2{font-size:18px;margin:0 0 8px}.install-help p{font-size:14px;margin:7px 0}.note{color:var(--muted);font-size:12px!important}
+footer{text-align:center;padding:18px;color:var(--muted);font-size:14px}footer p{margin:0 0 4px;font-weight:700;color:var(--navy)}
+@media(min-width:650px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.hero{padding-top:42px}.tile{min-height:155px}}
+@media(max-width:390px){.welcome{align-items:flex-start;flex-direction:column}.install-btn{width:100%}}
